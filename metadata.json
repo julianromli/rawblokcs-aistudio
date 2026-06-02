@@ -1,0 +1,6 @@
+{
+  "name": "Rawblox E-commerce Landing Page",
+  "description": "A modern, minimalist e-commerce streetwear landing page inspired by RAWBLOX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
